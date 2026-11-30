@@ -1,0 +1,7 @@
+/workspaces/Sidebar-Player-Buttons/obj/Debug/net48/SidbaPlayerButtons.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/Sidebar-Player-Buttons/obj/Debug/net48/SidbaPlayerButtons.csproj.CoreCompileInputs.cache
+/workspaces/Sidebar-Player-Buttons/obj/Debug/net48/SidbaPlayerButtons.sourcelink.json
+/workspaces/Sidebar-Player-Buttons/bin/Debug/net48/mb_SidbaPlayerButtons.dll
+/workspaces/Sidebar-Player-Buttons/bin/Debug/net48/mb_SidbaPlayerButtons.pdb
+/workspaces/Sidebar-Player-Buttons/obj/Debug/net48/mb_SidbaPlayerButtons.dll
+/workspaces/Sidebar-Player-Buttons/obj/Debug/net48/mb_SidbaPlayerButtons.pdb
